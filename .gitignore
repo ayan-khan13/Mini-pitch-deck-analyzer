@@ -1,0 +1,17 @@
+.env
+.venv/
+*.pdf
+__pycache__/
+.pytest_cache/
+.runtime/
+*.sqlite*
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.pem
+*.key
+uploads/
+outputs/uploads/
+DeckLens-AI-submission.zip
+
