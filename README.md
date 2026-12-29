@@ -2,7 +2,7 @@
 
 DeckLens reads a public startup pitch deck and returns seven evidence-linked fields, four rubric scores, and a review of unsupported or inconsistent claims. The two included analyses were generated with GPT-6 Luna through the OpenAI Responses API. Open the dashboard without credentials to inspect the saved results, compare decks, and download JSON.
 
-[Approach](#approach) · [Tools](#tools) · [Prompts](#prompts) · [What failed](#what-failed)
+[Approach](#approach) · [Tools](#tools) · [Prompts](#actual-prompts) · [What failed](#what-failed)
 
 ![Sample analysis with slide references](assets/sample.png)
 
@@ -85,7 +85,7 @@ Zero corresponds to missing evidence, one to a vague assertion, two to specific 
 | SQLite and SHA-256 | Track API usage and identify cached analyses. |
 | python-dotenv and pytest | Load local configuration and run automated tests. |
 
-## Prompts
+### Actual prompts
 
 The files below are loaded directly as developer instructions for their respective calls. Each output records the prompt hashes. Document text and selected images are submitted as user-role data.
 
@@ -96,7 +96,7 @@ The files below are loaded directly as developer instructions for their respecti
 | [Verification](prompts/verification.txt) | “Repair citation errors from the supplied Python findings.” |
 | [Scoring](prompts/scoring.txt) | “Cite exact integer keys from evidence_catalog in evidence_ids.” |
 
-## Persistence and budget
+### Persistence and budget
 
 The final cache includes the PDF hash, model, prompt hashes, rubric, schema, source code fingerprint, source metadata and extraction settings. Private stage checkpoints allow interrupted runs to resume. SQLite provides atomic budget reservations across processes. Each attempted request reserves estimated input, image allowance and maximum output before the network call. SDK retries are disabled. A failed attempt with unavailable usage retains the whole reservation. The ledger records reasoning tokens as a subset of output. The request estimator is conservative on these samples but is not a provider tokenizer. Uploaded documents, local intermediates and the ledger stay outside Git.
 
@@ -115,11 +115,11 @@ The saved flags include manual corrections. Airbnb's 84M projected trips at $25 
 
 ![Local comparison table and score chart](assets/comparison.png)
 
-## What failed
+### What failed
 
 Airbnb supplied no native text. OCR recovered prose but dropped the $500K figure on page 14. Vision recovered the ask. One sandbox connection failed, and one verification response ended mid-JSON. The verifier received a larger output allowance. A later scoring response paraphrased a citation and failed validation. Indexed excerpts eliminated free-form score citations. UberCab’s original scoring catalog exceeded the remaining reservation. Reusing verified excerpts allowed the request to complete within budget. Several extraction excerpts still combine noncontiguous text and fail strict matching. The saved outputs explicitly mark those excerpts unverified. [Experiment log](EXPERIMENT_LOG.md)
 
-## Usage and timing
+### Usage and timing
 
 Initial sample generation recorded **17 attempted requests**, including 15 successful structured responses and two failed attempts. One successful scoring response was subsequently rejected by local citation checks. Reported usage was **96,944 input + 23,282 output = 120,226 tokens**, including 1,570 reasoning tokens. The two failed attempts retained 55,199 reserved tokens. Total budget consumption was **175,425/200,000**. Logged request time was **143.10 seconds** including failures. The current Airbnb and UberCab outputs record 22.00 and 52.50 seconds respectively. These runs can reuse checkpoints.
 
