@@ -1,0 +1,12 @@
+{
+  "Airbnb": {
+    "review": "Page 7 projects $2.1B from 84 million trips at $25 each. Page 14 targets $2M from 80,000 trips. Both products reconcile. The $24 commission example is close to the $25 average. Page 5 does not justify the assumed 15% capture rate.",
+    "false_positive_flags": [],
+    "flag_index_convention": "zero-based output array"
+  },
+  "UberCab": {
+    "review": "Page 19 lists SF and NYC as initial markets. Including the expansion cities gives 52.37% if PA means Philadelphia, consistent with a rounded 50%. Page 17 supports the rounded $4.2B estimate. The top-four concentration lacks supporting data. Recruiting 15 clients does not establish paid rides.",
+    "false_positive_flags": [],
+    "flag_index_convention": "zero-based output array"
+  }
+}

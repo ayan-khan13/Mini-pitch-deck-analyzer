@@ -1,0 +1,24 @@
+[
+  {
+    "Deck": "Airbnb",
+    "Team": 8,
+    "Market": 7,
+    "Traction": 3,
+    "Clarity": 10,
+    "Overall": 7.0,
+    "Unsupported": 1,
+    "Inconsistent": 0,
+    "Fields with supported evidence / 7": 6
+  },
+  {
+    "Deck": "UberCab",
+    "Team": 0,
+    "Market": 6,
+    "Traction": 2,
+    "Clarity": 8,
+    "Overall": 4.0,
+    "Unsupported": 1,
+    "Inconsistent": 0,
+    "Fields with supported evidence / 7": 3
+  }
+]

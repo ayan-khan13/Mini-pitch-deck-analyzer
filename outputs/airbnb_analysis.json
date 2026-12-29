@@ -1,0 +1,678 @@
+{
+  "schema_version": "1.0",
+  "deck_metadata": {
+    "startup_name": "Airbnb",
+    "filename": "airbnbs-pitch-deck-1.pdf",
+    "sha256": "35e40e72ebd1a50176703ad7f2d66ce09267d2f2a84ab17dfa40f3f302a5fa9a",
+    "total_slides": 14,
+    "source_url": "https://upmetrics.co/templates/airbnbs-pitch-deck.pdf",
+    "model": "gpt-6-luna",
+    "prompt_hashes": {
+      "extraction": "61525d1f4a7a412bd3d76619a357d8eed4fa8c41ff63a49e154e3a027c15a795",
+      "scoring": "634af7fffd176c9f32557fb9c3a548831981c2a3f225c2d15c3b49201afde595",
+      "verification": "f392b7ffeafce9b7feedc79c793aae1f11158273e03d221eaa0ba6b2a7e5dfec",
+      "visual_analysis": "3917a5b3dd8ce664b32a128c40906934408302cb5839547832f571f3717d5b47"
+    }
+  },
+  "extracted_fields": {
+    "problem": {
+      "value": [
+        {
+          "value": "Price is an important concern for customers booking travel online.",
+          "evidence": [
+            {
+              "slide": 2,
+              "kind": "ocr",
+              "excerpt": "Price is a important concern for customers booking travel online.",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "Hotels leave travelers disconnected from the city and its culture; the deck says there is no easy way to book a room with a local or become a host.",
+          "evidence": [
+            {
+              "slide": 2,
+              "kind": "ocr",
+              "excerpt": "Hotels leave you disconnected from the city and its culture, No easy way exists to book a room witha local or become a host.",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "found",
+      "source_slides": [
+        2
+      ]
+    },
+    "solution": {
+      "value": [
+        {
+          "value": "A web platform where users can rent out their space to host travelers.",
+          "evidence": [
+            {
+              "slide": 3,
+              "kind": "ocr",
+              "excerpt": "A web platform where users can rent out their space to host travelers",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "Product flow: Search by City → Review Listings → Book It!",
+          "evidence": [
+            {
+              "slide": 6,
+              "kind": "visual",
+              "excerpt": "A three-step process runs left to right: “Search by City” → “Review Listings” → “Book It!”",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "found",
+      "source_slides": [
+        3,
+        6
+      ]
+    },
+    "market_size": {
+      "value": [
+        {
+          "value": "The deck estimates 2 Billion+ trips booked worldwide as the Total Available Market, 560M “Budget & Online” as the Serviceable Available Market, and 84M trips with AB&B as “Share of Market.” It labels 84M as 15% of Available Market; no period is shown.",
+          "evidence": [
+            {
+              "slide": 5,
+              "kind": "visual",
+              "excerpt": "2 Billion+ trips booked worldwide (Total Available Market); 560M for “Budget & Online” (Serviceable Available Market); and 84M trips with AB&B (Share of Market). The small note under the third figure says 15% of Available Market. No axes or period are shown.",
+              "verification": "unverified"
+            }
+          ]
+        }
+      ],
+      "status": "uncertain",
+      "source_slides": [
+        5
+      ]
+    },
+    "business_model": {
+      "value": [
+        {
+          "value": "The company says it takes a 10% commission on each transaction.",
+          "evidence": [
+            {
+              "slide": 7,
+              "kind": "ocr",
+              "excerpt": "We take a 10% commission on each transaction.",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "The slide shows a $25 average fee, noted as “$80/night @ 3 nights,” and labels $2.1B revenue “Projected by 2011.” This is a projection, not reported achieved revenue.",
+          "evidence": [
+            {
+              "slide": 7,
+              "kind": "visual",
+              "excerpt": "$25 “Avg Fee” (noted as $80/night at 3 nights) → $2.1B “Revenue,” projected by 2011.",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "found",
+      "source_slides": [
+        7
+      ]
+    },
+    "traction": {
+      "value": [
+        {
+          "value": "The deck cites 660,000 total Couchsurfing.com users and 50,000 Craigslist temporary-housing listings per week in the US for 07/09–07/16 as market validation; neither figure is AirBed & Breakfast traction.",
+          "evidence": [
+            {
+              "slide": 4,
+              "kind": "visual",
+              "excerpt": "Couchsurfing.com has 660,000 total users; Craigslist.com has 50,000 temporary housing listings per week in the US, for 07/09–07/16.",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "A user testimonial says, “A complete success. It is easy fo use and it made me money.” The deck does not quantify overall transactions or revenue.",
+          "evidence": [
+            {
+              "slide": 13,
+              "kind": "ocr",
+              "excerpt": "A complete success. It is easy fo use and it made me money.",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "partial",
+      "source_slides": [
+        4,
+        13
+      ]
+    },
+    "team": {
+      "value": [
+        {
+          "value": "Joe Gebbia — User Interface & PR; described as an entrepreneur and designer, RISD graduate with dual BFAs in graphic design and industrial design.",
+          "evidence": [
+            {
+              "slide": 11,
+              "kind": "ocr",
+              "excerpt": "Joe Gebbia, User Interface & PR\nEntrepreneur and designer. Holds a patent for his product, CritBuns®,\nA graduate of the Rhode Island School of Design (RISD), has dual BFA’s in\ngraphic design and industrial design.",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "Brian Chesky — Business Development & Brand; described as an industrial design consultant and RISD graduate with a BFA in industrial design.",
+          "evidence": [
+            {
+              "slide": 11,
+              "kind": "ocr",
+              "excerpt": "Brian Chesky, Business Development & Brand\nFounder of Brian Chesky, Inc, industrial design consultant. A graduate of\nthe Rhode Island School of Design (RISD), has a BFA in industrial design.",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "Nathan Blecharcyk — Developer; the slide says he created Facebook apps “Your neighbors” (75,000 users) and “Rolodextrous,” and recently launched “Identified Hits.”",
+          "evidence": [
+            {
+              "slide": 11,
+              "kind": "ocr",
+              "excerpt": "Nathan Blecharcyk, Developer\nCreated Facebook Apps \"Your neighbors” (75,000 users) and \"Rolodextrous”\nrecently launched “Identified Hits\".",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "Michael Seibel — Advisor; described as CEO and co-founder of justin.tv.",
+          "evidence": [
+            {
+              "slide": 11,
+              "kind": "ocr",
+              "excerpt": "Michael Seibel, Advisor\nMichael is the CEO and co-founder of www justin.ty",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "found",
+      "source_slides": [
+        11
+      ]
+    },
+    "ask": {
+      "value": [
+        {
+          "value": "The deck presents a $500K angel round as an initial investment opportunity.",
+          "evidence": [
+            {
+              "slide": 14,
+              "kind": "visual",
+              "excerpt": "A large green circle pairs “$500K” with “ANGEL ROUND” and the descriptor “initial investment opportunity.”",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "The company says it is seeking 12 months of financing to reach 80,000 transactions. It associates 80K trips at an average $25 fee with $2M revenue over 12 months.",
+          "evidence": [
+            {
+              "slide": 14,
+              "kind": "ocr",
+              "excerpt": "We are looking for 12 months financing to reach 80,000 transactions on AirBed&Breakfast.",
+              "verification": "matched"
+            },
+            {
+              "slide": 14,
+              "kind": "visual",
+              "excerpt": "“80K” is paired with “TRIPS W/AB&B” and “avg $25 fee.” An arrow points from this trips figure to “$2M,” labeled “REVENUE” and “over 12 months.”",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "found",
+      "source_slides": [
+        14
+      ]
+    }
+  },
+  "scores": {
+    "team": {
+      "score": 8,
+      "evidence": "Team members have relevant design and software backgrounds, distinct named roles, and stated prior achievements, but evidence of substantial directly relevant operating experience is limited.",
+      "breakdown": {
+        "Relevant experience": 2,
+        "Technical and business capabilities": 2,
+        "Complementary responsibilities": 2,
+        "Achievements": 2
+      },
+      "citations": [
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "Joe Gebbia, User Interface & PR",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "Entrepreneur and designer. Holds a patent for his product, CritBuns®,",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "A graduate of the Rhode Island School of Design (RISD), has dual BFA’s in",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "graphic design and industrial design.",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "Brian Chesky, Business Development & Brand",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "Founder of Brian Chesky, Inc, industrial design consultant. A graduate of",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "the Rhode Island School of Design (RISD), has a BFA in industrial design.",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "Nathan Blecharcyk, Developer",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "Created Facebook Apps \"Your neighbors” (75,000 users) and \"Rolodextrous”",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "recently launched “Identified Hits\". A graduate of computer science Harvard,",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "Nate has worked at Microsoft, OPNET Technologies, and Batiq.",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "Michael Seibel, Advisor",
+          "verification": "matched"
+        },
+        {
+          "slide": 11,
+          "kind": "ocr",
+          "excerpt": "Michael is the CEO and co-founder of www justin.ty, a San Francisco based venture funded start up that delivers live video to the internet.",
+          "verification": "matched"
+        }
+      ],
+      "source_slides": [
+        11
+      ],
+      "missing": "Insufficient information to evaluate the team’s record of building and scaling a comparable venture or the depth of experience in short-term lodging, marketplace operations, and hospitality."
+    },
+    "market": {
+      "score": 7,
+      "evidence": "The deck identifies travel affordability and local accommodation as its opportunity, implies travelers and potential hosts as customers, estimates 2 billion-plus worldwide trips and 560 million budget/online trips, and names sources for the market estimates.",
+      "breakdown": {
+        "Opportunity": 2,
+        "Target customers": 1,
+        "Sizing methodology": 2,
+        "Sources": 2
+      },
+      "citations": [
+        {
+          "slide": 2,
+          "kind": "ocr",
+          "excerpt": "Price is a important concern for customers",
+          "verification": "matched"
+        },
+        {
+          "slide": 2,
+          "kind": "ocr",
+          "excerpt": "Hotels leave you disconnected from the city",
+          "verification": "matched"
+        },
+        {
+          "slide": 2,
+          "kind": "ocr",
+          "excerpt": "No easy way exists to book a room witha",
+          "verification": "matched"
+        },
+        {
+          "slide": 2,
+          "kind": "ocr",
+          "excerpt": "local or become a host.",
+          "verification": "matched"
+        },
+        {
+          "slide": 3,
+          "kind": "ocr",
+          "excerpt": "A web platform where users can rent out their",
+          "verification": "matched"
+        },
+        {
+          "slide": 3,
+          "kind": "ocr",
+          "excerpt": "space to host travelers to:",
+          "verification": "matched"
+        },
+        {
+          "slide": 5,
+          "kind": "visual",
+          "excerpt": "Slide titled “Market Size,” with three orange circles of decreasing size arranged left to right: 2 Billion+ trips booked worldwide (Total Available Market); 560M for “Budget & Online” (Serviceable Available Market); and 84M trips with AB&B (Share of Market).",
+          "verification": "matched"
+        },
+        {
+          "slide": 5,
+          "kind": "visual",
+          "excerpt": "The small note under the third figure says 15% of Available Market. Sources under the first two figures are Travel Industry Association of America and World Tourism Organization, and comScore, respectively. The circles visually imply relative scale; no axes or period are shown.",
+          "verification": "matched"
+        },
+        {
+          "slide": 5,
+          "kind": "ocr",
+          "excerpt": "source: Travel Incasiny dissociation of America & source: comscore Tite of Avafable Market",
+          "verification": "matched"
+        },
+        {
+          "slide": 5,
+          "kind": "ocr",
+          "excerpt": "World Taurnem Oeperization,",
+          "verification": "matched"
+        }
+      ],
+      "source_slides": [
+        2,
+        3,
+        5
+      ],
+      "missing": "Customer segments are only broadly implied; the sizing lacks a clear period and reproducible methodology, and the 84 million figure’s market denominator is unclear."
+    },
+    "traction": {
+      "score": 3,
+      "evidence": "One user testimonial says the service was easy to use and made money, but the cited external marketplace figures are not AirBed & Breakfast adoption or commercial performance.",
+      "breakdown": {
+        "Adoption": 1,
+        "Commercial validation": 1,
+        "Growth": 0,
+        "Supporting evidence": 1
+      },
+      "citations": [
+        {
+          "slide": 13,
+          "kind": "ocr",
+          "excerpt": "made me money.”",
+          "verification": "matched"
+        },
+        {
+          "slide": 4,
+          "kind": "ocr",
+          "excerpt": "total users* temporary housing listings per",
+          "verification": "matched"
+        },
+        {
+          "slide": 4,
+          "kind": "ocr",
+          "excerpt": "week in the US. 07/09 -— 07/16",
+          "verification": "matched"
+        },
+        {
+          "slide": 4,
+          "kind": "visual",
+          "excerpt": "Slide titled “Market Validation.” Two side-by-side figures: Couchsurfing.com has 660,000 total users; Craigslist.com has 50,000 temporary housing listings per week in the US, for 07/09–07/16. Both figures have superscript source markers.",
+          "verification": "matched"
+        }
+      ],
+      "source_slides": [
+        4,
+        13
+      ],
+      "missing": "Insufficient information to evaluate AirBed & Breakfast adoption, paid transactions, revenue, or growth over time; the deck provides no quantified company-specific traction."
+    },
+    "clarity": {
+      "score": 10,
+      "evidence": "The deck clearly states customer problems, describes a web platform and a search-review-book flow, specifies a 10% commission, uses labeled slides and visuals, and asks for a $500K angel round to pursue 80,000 transactions over 12 months.",
+      "breakdown": {
+        "Problem": 2,
+        "Solution": 2,
+        "Business model": 2,
+        "Presentation": 2,
+        "Funding objectives": 2
+      },
+      "citations": [
+        {
+          "slide": 2,
+          "kind": "ocr",
+          "excerpt": "Price is a important concern for customers",
+          "verification": "matched"
+        },
+        {
+          "slide": 2,
+          "kind": "ocr",
+          "excerpt": "Hotels leave you disconnected from the city",
+          "verification": "matched"
+        },
+        {
+          "slide": 2,
+          "kind": "ocr",
+          "excerpt": "No easy way exists to book a room witha",
+          "verification": "matched"
+        },
+        {
+          "slide": 2,
+          "kind": "ocr",
+          "excerpt": "local or become a host.",
+          "verification": "matched"
+        },
+        {
+          "slide": 3,
+          "kind": "ocr",
+          "excerpt": "A web platform where users can rent out their",
+          "verification": "matched"
+        },
+        {
+          "slide": 3,
+          "kind": "ocr",
+          "excerpt": "space to host travelers to:",
+          "verification": "matched"
+        },
+        {
+          "slide": 6,
+          "kind": "ocr",
+          "excerpt": "SEARCH BY CITY ———- REVIEWLISTINGS -——~ BOOKIT!",
+          "verification": "matched"
+        },
+        {
+          "slide": 6,
+          "kind": "visual",
+          "excerpt": "Slide titled “Product.” A three-step process runs left to right: “Search by City” → “Review Listings” → “Book It!”",
+          "verification": "matched"
+        },
+        {
+          "slide": 7,
+          "kind": "ocr",
+          "excerpt": "We take a 10% commission on each transaction.",
+          "verification": "matched"
+        },
+        {
+          "slide": 7,
+          "kind": "visual",
+          "excerpt": "Slide titled “Business Model.” The statement at top says the service takes a 10% commission on each transaction.",
+          "verification": "matched"
+        },
+        {
+          "slide": 8,
+          "kind": "ocr",
+          "excerpt": "Adoption Strategy",
+          "verification": "matched"
+        },
+        {
+          "slide": 8,
+          "kind": "visual",
+          "excerpt": "Slide titled “Adoption Strategy,” organized into three columns: Events, Partnerships, and Craigslist.",
+          "verification": "matched"
+        },
+        {
+          "slide": 14,
+          "kind": "visual",
+          "excerpt": "The page is titled “Financial.” It says the company is seeking 12 months of financing to reach 80,000 transactions on AirBed&Breakfast.",
+          "verification": "matched"
+        },
+        {
+          "slide": 14,
+          "kind": "visual",
+          "excerpt": "A large green circle pairs “$500K” with “ANGEL ROUND” and the descriptor “initial investment opportunity.”",
+          "verification": "matched"
+        },
+        {
+          "slide": 14,
+          "kind": "visual",
+          "excerpt": "To the right, an orange circle labeled “80K” is paired with “TRIPS W/AB&B” and “avg $25 fee.” An arrow points from this trips figure to “$2M,” labeled “REVENUE” and “over 12 months.” The visual indicates a relationship between 80,000 trips at an average $25 fee and $2M revenue over 12 months.",
+          "verification": "matched"
+        }
+      ],
+      "source_slides": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        14
+      ],
+      "missing": "The funding objective is presented, but supporting assumptions and milestones are sparse; the $2.1B revenue projection is not reconciled clearly with its stated inputs."
+    }
+  },
+  "overall_score": 7.0,
+  "flags": [
+    {
+      "claim": "84M projected trips represent 15% of the available market.",
+      "severity": "medium",
+      "verification_status": "unsupported",
+      "category": "market sizing / share definition",
+      "evidence": [
+        {
+          "slide": 5,
+          "kind": "visual",
+          "excerpt": "The small note under the third figure says 15% of Available Market.",
+          "verification": "matched"
+        }
+      ],
+      "reason": "15% of 560M equals 84M. The slide gives no adoption model to justify capturing that share.",
+      "recommendation": "Show the expected conversion rate and timeframe for reaching 15%.",
+      "source_slides": [
+        5
+      ]
+    },
+    {
+      "claim": "The $25 average fee is difficult to reconcile with the stated 10% commission and the $80/night, three-night example.",
+      "severity": "medium",
+      "verification_status": "uncertain",
+      "category": "business model / unit economics",
+      "evidence": [
+        {
+          "slide": 7,
+          "kind": "ocr",
+          "excerpt": "We take a 10% commission on each transaction.",
+          "verification": "matched"
+        },
+        {
+          "slide": 7,
+          "kind": "visual",
+          "excerpt": "$25 “Avg Fee” (noted as $80/night at 3 nights)",
+          "verification": "matched"
+        }
+      ],
+      "reason": "A 10% commission on $80 per night for three nights would be $24, near $25, but the deck does not state whether the example is approximate or how the average fee was calculated.",
+      "recommendation": "Show the transaction value, commission rate, and rounding or other assumptions supporting the average fee.",
+      "source_slides": [
+        7
+      ]
+    }
+  ],
+  "validation_summary": {
+    "unverified_facts": [
+      [
+        "market_size",
+        "The deck estimates 2 Billion+ trips booked worldwide as the Total Available Market, 560M “Budget & Online” as the Serviceable Available Market, and 84M trips with AB&B as “Share of Market.” It labels 84M as 15% of Available Market; no period is shown."
+      ]
+    ]
+  },
+  "processing_metrics": {
+    "requests": [
+      {
+        "model": "gpt-6-luna",
+        "stage": "extraction",
+        "reserved": 16012,
+        "status": "success",
+        "seconds": 8.38,
+        "usage_unknown": false,
+        "input_tokens": 3858,
+        "output_tokens": 1537,
+        "total_tokens": 5395,
+        "reasoning_tokens": 0,
+        "estimated_usd": 0.0011543
+      },
+      {
+        "model": "gpt-6-luna",
+        "stage": "verification",
+        "reserved": 24627,
+        "status": "success",
+        "seconds": 9.28,
+        "usage_unknown": false,
+        "input_tokens": 5752,
+        "output_tokens": 2461,
+        "total_tokens": 8213,
+        "reasoning_tokens": 0,
+        "estimated_usd": 0.0018057000000000001
+      },
+      {
+        "model": "gpt-6-luna",
+        "stage": "scoring",
+        "reserved": 21357,
+        "status": "success",
+        "seconds": 3.31,
+        "usage_unknown": false,
+        "input_tokens": 9976,
+        "output_tokens": 580,
+        "total_tokens": 10556,
+        "reasoning_tokens": 0,
+        "estimated_usd": 0.0012875999999999999
+      }
+    ],
+    "seconds": 22.0
+  },
+  "limitations": [
+    "Visual observations are interpretations. Citations use one-based PDF pages.",
+    "Claim flags were manually reviewed against the PDF after model generation. See data/ground_truth/review.json."
+  ]
+}

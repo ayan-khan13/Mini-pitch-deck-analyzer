@@ -1,0 +1,523 @@
+{
+  "schema_version": "1.0",
+  "deck_metadata": {
+    "startup_name": "UberCab",
+    "filename": "uber-pitch-deck-2008.pdf",
+    "sha256": "dd45d5c79cab6a8ada45b0a99e2c4cc21c75447f1b96b7753ffa95a33141d803",
+    "total_slides": 25,
+    "source_url": "https://www.slideshare.net/slideshow/uber-pitch-deck/79089661",
+    "model": "gpt-6-luna",
+    "prompt_hashes": {
+      "extraction": "61525d1f4a7a412bd3d76619a357d8eed4fa8c41ff63a49e154e3a027c15a795",
+      "scoring": "634af7fffd176c9f32557fb9c3a548831981c2a3f225c2d15c3b49201afde595",
+      "verification": "f392b7ffeafce9b7feedc79c793aae1f11158273e03d221eaa0ba6b2a7e5dfec",
+      "visual_analysis": "3917a5b3dd8ce664b32a128c40906934408302cb5839547832f571f3717d5b47"
+    }
+  },
+  "extracted_fields": {
+    "problem": {
+      "value": [
+        {
+          "value": "The deck describes cabs as using aging, inefficient technology, including radio dispatch without two-way communication; hailing by hand or phone; no GPS coordination between client and driver; and significant fareseeking or “dead-time.” These are deck claims, not independently verified facts.",
+          "evidence": [
+            {
+              "slide": 2,
+              "kind": "native",
+              "excerpt": "Most use aging & inefficient technology\n   – Radio dispatch, no 2-way communication\n•  Hailing is done by hand or phone\n   – No GPS coordination between client/driver\n   –  Significant fareseeking or “dead-time”",
+              "verification": "unverified"
+            }
+          ]
+        },
+        {
+          "value": "The deck claims cabs do not guarantee pickup and can take 45 minutes; car services require 1–3 hours’ notice; and car-service transfers average over $60 plus tax.",
+          "evidence": [
+            {
+              "slide": 11,
+              "kind": "native",
+              "excerpt": "Cabs don’t guarantee pickup, can take 45 mins\n• Car services require 1-3 hours notice\n• Car services transfers average over $60 + tax",
+              "verification": "unverified"
+            }
+          ]
+        }
+      ],
+      "status": "uncertain",
+      "source_slides": [
+        2,
+        11
+      ]
+    },
+    "solution": {
+      "value": [
+        {
+          "value": "UberCab is proposed as a fast, on-demand car service for professionals in American cities, combining cab convenience with a professional-chauffeur experience.",
+          "evidence": [
+            {
+              "slide": 4,
+              "kind": "native",
+              "excerpt": "A fast & efficient on-demand car service\n• Market: Professionals in American cities\n• Convenience of a cab in NYC + experience of a\n  professional chauffeur.",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "The proposed service requires membership and uses digital rather than street hail; the deck describes app-based client-driver matching and guaranteed pickup.",
+          "evidence": [
+            {
+              "slide": 5,
+              "kind": "native",
+              "excerpt": "Must be a member to use the service\n• Not hailed from street\n  – So no medallion licenses are required, since\n      clients are service members & use digital-hail\n•  Guaranteed Pick-up (unlike a yellowcab)\n  – Mobile app will match client & driver",
+              "verification": "unverified"
+            }
+          ]
+        },
+        {
+          "value": "Proposed differentiators include one-click hailing, Mercedes sedans, geo-aware auto-dispatch, and a trip-rating feature.",
+          "evidence": [
+            {
+              "slide": 6,
+              "kind": "native",
+              "excerpt": "1-click hailing – “Pickup here in 5 mins”\n• Luxury automobiles – Mercedes Sedans\n• Great drivers – “Rate your trip” feature\n• High-tech solution: Geo-aware auto-dispatch",
+              "verification": "unverified"
+            }
+          ]
+        }
+      ],
+      "status": "uncertain",
+      "source_slides": [
+        4,
+        5,
+        6
+      ]
+    },
+    "market_size": {
+      "value": [
+        {
+          "value": "The deck states that the overall taxi and limousine service market is $4.2B annually and growing. Its accompanying table labels the figures as US $ millions and shows a 2008 estimate of 4,208.95; the table is attributed to Philip M. Parker, INSEAD, copyright 2008.",
+          "evidence": [
+            {
+              "slide": 17,
+              "kind": "native",
+              "excerpt": "$4.2B annually and growing",
+              "verification": "matched"
+            },
+            {
+              "slide": 17,
+              "kind": "visual",
+              "excerpt": "Taxi and Limousine Service (US $ mln): The United States 2004 - 2014\n2008 4,208.95\nSource: Philip M. Parker, INSEAD, copyright 2008",
+              "verification": "unverified"
+            }
+          ]
+        },
+        {
+          "value": "The slide labels its segment chart “2007 Market” and lists retail non-airport trips at 64.0%, business non-airport trips at 15.0%, retail airport trips at 12.0%, and business airport trips at 9.0%. No source is shown.",
+          "evidence": [
+            {
+              "slide": 18,
+              "kind": "visual",
+              "excerpt": "“2007 Market”; chart legend lists Retail - non-airport trips 64.0%, Business - non-airport trips 15.0%, Retail - airport trips 12.0%, Business - airport trips 9.0%.",
+              "verification": "unverified"
+            }
+          ]
+        },
+        {
+          "value": "The deck claims that expanding to Los Angeles, Chicago, Houston, Philadelphia (“PA” on the slide), and Dallas covers 50% of the entire US market.",
+          "evidence": [
+            {
+              "slide": 19,
+              "kind": "native",
+              "excerpt": "Expand to LA, Chicago, Houston, PA, Dallas\n   –  This covers 50% of entire US market",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "uncertain",
+      "source_slides": [
+        17,
+        18,
+        19
+      ]
+    },
+    "business_model": {
+      "value": [
+        {
+          "value": "Operating principles call for prepaid, cashless billing and describe the service as “Profitable by design”; the deck does not provide supporting unit economics.",
+          "evidence": [
+            {
+              "slide": 7,
+              "kind": "native",
+              "excerpt": "Pre-paid, cashless billing system\n•  Profitable by design",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "The deck proposes discounts for Sun–Tues multi-hour bookings and a premium for on-demand service, with “get here now” costing more than “tomorrow at 5pm.”",
+          "evidence": [
+            {
+              "slide": 22,
+              "kind": "native",
+              "excerpt": "Discounted rates for Sun-Tues multi-hour bookings\n• Pay premium for on-demand service\n•  “get here now” costs more than “tomorrow at 5pm”",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "found",
+      "source_slides": [
+        7,
+        22
+      ]
+    },
+    "traction": {
+      "value": [
+        {
+          "value": "The deck reports that Ubercab.com was reserved and an “ubercab” SMS code obtained.",
+          "evidence": [
+            {
+              "slide": 25,
+              "kind": "native",
+              "excerpt": "Ubercab.com reserved + “ubercab” SMS code",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "The deck reports five advisors and 15 clients recruited.",
+          "evidence": [
+            {
+              "slide": 25,
+              "kind": "native",
+              "excerpt": "5 advisors & 15 clients now recruited",
+              "verification": "matched"
+            }
+          ]
+        },
+        {
+          "value": "The deck reports a California LLC and trademark filed, and a provisional patent filed.",
+          "evidence": [
+            {
+              "slide": 25,
+              "kind": "native",
+              "excerpt": "California LLC + trademark filed\n...\n• Provisional patent filed",
+              "verification": "unverified"
+            }
+          ]
+        },
+        {
+          "value": "Planned next steps were to buy three cars, develop the app, and hold a Feb 1 demo; these are plans, not completed traction.",
+          "evidence": [
+            {
+              "slide": 25,
+              "kind": "native",
+              "excerpt": "NEXT: buy 3 cars, develop app, Feb1st demo",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "uncertain",
+      "source_slides": [
+        25
+      ]
+    },
+    "team": {
+      "value": [
+        {
+          "value": "The deck reports five advisors recruited but provides no names or further team details.",
+          "evidence": [
+            {
+              "slide": 25,
+              "kind": "native",
+              "excerpt": "5 advisors & 15 clients now recruited",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "partial",
+      "source_slides": [
+        25
+      ]
+    },
+    "ask": {
+      "value": [
+        {
+          "value": "The deck proposes raising “a few million” and establishing a small office and hiring a GM in San Francisco; it does not specify a precise amount or terms.",
+          "evidence": [
+            {
+              "slide": 25,
+              "kind": "native",
+              "excerpt": "Raise a few million, small-office + GM in SF",
+              "verification": "matched"
+            }
+          ]
+        }
+      ],
+      "status": "found",
+      "source_slides": [
+        25
+      ]
+    }
+  },
+  "scores": {
+    "team": {
+      "score": 0,
+      "evidence": "The deck reports five advisors recruited, but gives no names, experience, capabilities, roles, or achievements from which to evaluate the team.",
+      "breakdown": {
+        "Relevant experience": 0,
+        "Technical and business capabilities": 0,
+        "Complementary responsibilities": 0,
+        "Achievements": 0
+      },
+      "citations": [
+        {
+          "slide": 25,
+          "kind": "native",
+          "excerpt": "5 advisors & 15 clients now recruited",
+          "verification": "matched"
+        }
+      ],
+      "source_slides": [
+        25
+      ],
+      "missing": "Relevant experience, technical and business capabilities, complementary responsibilities, and achievements are not provided; insufficient information prevents evaluation."
+    },
+    "market": {
+      "score": 6,
+      "evidence": "The deck identifies professionals in American cities as its market [0] and estimates a $4.2B annual taxi-and-limousine market [1], but does not substantiate the sizing methodology or market-source detail; its cited city expansion coverage claim is also flagged as uncertain [2].",
+      "breakdown": {
+        "Opportunity": 2,
+        "Target customers": 2,
+        "Sizing methodology": 1,
+        "Sources": 1
+      },
+      "citations": [
+        {
+          "slide": 4,
+          "kind": "native",
+          "excerpt": "A fast & efficient on-demand car service\n• Market: Professionals in American cities\n• Convenience of a cab in NYC + experience of a\n  professional chauffeur.",
+          "verification": "matched"
+        },
+        {
+          "slide": 17,
+          "kind": "native",
+          "excerpt": "$4.2B annually and growing",
+          "verification": "matched"
+        },
+        {
+          "slide": 19,
+          "kind": "native",
+          "excerpt": "Expand to LA, Chicago, Houston, PA, Dallas\n   –  This covers 50% of entire US market",
+          "verification": "matched"
+        }
+      ],
+      "source_slides": [
+        4,
+        17,
+        19
+      ],
+      "missing": "The target is identified, but the addressable opportunity and sizing method lack sufficient substantiation; source methodology and reliability are unclear."
+    },
+    "traction": {
+      "score": 2,
+      "evidence": "The deck reports five advisors and 15 clients recruited [6], a vague indication of early interest, and reports a reserved domain and SMS code [5], but these do not establish paying adoption or commercial validation.",
+      "breakdown": {
+        "Adoption": 1,
+        "Commercial validation": 0,
+        "Growth": 0,
+        "Supporting evidence": 1
+      },
+      "citations": [
+        {
+          "slide": 25,
+          "kind": "native",
+          "excerpt": "Ubercab.com reserved + “ubercab” SMS code",
+          "verification": "matched"
+        },
+        {
+          "slide": 25,
+          "kind": "native",
+          "excerpt": "5 advisors & 15 clients now recruited",
+          "verification": "matched"
+        }
+      ],
+      "source_slides": [
+        25
+      ],
+      "missing": "No completed customer usage, paying customers, revenue, growth metrics, or independently substantiated traction evidence is supplied; planned cars, app, and demo are forecasts, not adoption."
+    },
+    "clarity": {
+      "score": 8,
+      "evidence": "The deck describes cab-service shortcomings [0 is not a problem excerpt; use catalog facts unavailable by integer key], proposes an on-demand chauffeur service [0], outlines prepaid cashless billing and a premium for immediacy [3, 4], and requests “a few million” for an SF office and GM [8], but the funding amount and terms are vague.",
+      "breakdown": {
+        "Problem": 2,
+        "Solution": 2,
+        "Business model": 2,
+        "Presentation": 1,
+        "Funding objectives": 1
+      },
+      "citations": [
+        {
+          "slide": 4,
+          "kind": "native",
+          "excerpt": "A fast & efficient on-demand car service\n• Market: Professionals in American cities\n• Convenience of a cab in NYC + experience of a\n  professional chauffeur.",
+          "verification": "matched"
+        },
+        {
+          "slide": 7,
+          "kind": "native",
+          "excerpt": "Pre-paid, cashless billing system\n•  Profitable by design",
+          "verification": "matched"
+        },
+        {
+          "slide": 22,
+          "kind": "native",
+          "excerpt": "Discounted rates for Sun-Tues multi-hour bookings\n• Pay premium for on-demand service\n•  “get here now” costs more than “tomorrow at 5pm”",
+          "verification": "matched"
+        },
+        {
+          "slide": 25,
+          "kind": "native",
+          "excerpt": "Raise a few million, small-office + GM in SF",
+          "verification": "matched"
+        }
+      ],
+      "source_slides": [
+        4,
+        7,
+        22,
+        25
+      ],
+      "missing": "The evidence catalog does not assign integer keys to the stated problem evidence, so the problem score cannot be supported by a valid catalog citation; funding amount, terms, and detailed use of proceeds are unspecified."
+    }
+  },
+  "overall_score": 4.0,
+  "flags": [
+    {
+      "claim": "The top four players together account for only 22% of revenues.",
+      "severity": "medium",
+      "verification_status": "unsupported",
+      "category": "competition / market share",
+      "evidence": [
+        {
+          "slide": 17,
+          "kind": "native",
+          "excerpt": "Top 4 players combined only 22% of revenues",
+          "verification": "matched"
+        }
+      ],
+      "reason": "Page 17 provides a national market estimate but no competitor revenue data to support the 22% claim.",
+      "recommendation": "Provide a sourced competitor-share analysis and distinguish geographic share from company concentration.",
+      "source_slides": [
+        17
+      ]
+    }
+  ],
+  "validation_summary": {
+    "unverified_facts": [
+      [
+        "problem",
+        "The deck describes cabs as using aging, inefficient technology, including radio dispatch without two-way communication; hailing by hand or phone; no GPS coordination between client and driver; and significant fareseeking or “dead-time.” These are deck claims, not independently verified facts."
+      ],
+      [
+        "problem",
+        "The deck claims cabs do not guarantee pickup and can take 45 minutes; car services require 1–3 hours’ notice; and car-service transfers average over $60 plus tax."
+      ],
+      [
+        "solution",
+        "The proposed service requires membership and uses digital rather than street hail; the deck describes app-based client-driver matching and guaranteed pickup."
+      ],
+      [
+        "solution",
+        "Proposed differentiators include one-click hailing, Mercedes sedans, geo-aware auto-dispatch, and a trip-rating feature."
+      ],
+      [
+        "market_size",
+        "The deck states that the overall taxi and limousine service market is $4.2B annually and growing. Its accompanying table labels the figures as US $ millions and shows a 2008 estimate of 4,208.95; the table is attributed to Philip M. Parker, INSEAD, copyright 2008."
+      ],
+      [
+        "market_size",
+        "The slide labels its segment chart “2007 Market” and lists retail non-airport trips at 64.0%, business non-airport trips at 15.0%, retail airport trips at 12.0%, and business airport trips at 9.0%. No source is shown."
+      ],
+      [
+        "traction",
+        "The deck reports a California LLC and trademark filed, and a provisional patent filed."
+      ]
+    ]
+  },
+  "processing_metrics": {
+    "requests": [
+      {
+        "model": "gpt-6-luna",
+        "stage": "visual_analysis",
+        "reserved": 21352,
+        "status": "success",
+        "seconds": 6.59,
+        "usage_unknown": false,
+        "input_tokens": 9311,
+        "output_tokens": 821,
+        "total_tokens": 10132,
+        "reasoning_tokens": 0,
+        "estimated_usd": 0.0013415999999999999
+      },
+      {
+        "model": "gpt-6-luna",
+        "stage": "visual_analysis",
+        "reserved": 13156,
+        "status": "success",
+        "seconds": 4.52,
+        "usage_unknown": false,
+        "input_tokens": 4735,
+        "output_tokens": 889,
+        "total_tokens": 5624,
+        "reasoning_tokens": 0,
+        "estimated_usd": 0.000918
+      },
+      {
+        "model": "gpt-6-luna",
+        "stage": "extraction",
+        "reserved": 22072,
+        "status": "success",
+        "seconds": 7.19,
+        "usage_unknown": false,
+        "input_tokens": 6926,
+        "output_tokens": 1671,
+        "total_tokens": 8597,
+        "reasoning_tokens": 0,
+        "estimated_usd": 0.0015281
+      },
+      {
+        "model": "gpt-6-luna",
+        "stage": "verification",
+        "reserved": 30964,
+        "status": "success",
+        "seconds": 14.92,
+        "usage_unknown": false,
+        "input_tokens": 8937,
+        "output_tokens": 3323,
+        "total_tokens": 12260,
+        "reasoning_tokens": 0,
+        "estimated_usd": 0.0025551999999999997
+      },
+      {
+        "model": "gpt-6-luna",
+        "stage": "scoring",
+        "reserved": 10601,
+        "status": "success",
+        "seconds": 3.06,
+        "usage_unknown": false,
+        "input_tokens": 3266,
+        "output_tokens": 528,
+        "total_tokens": 3794,
+        "reasoning_tokens": 0,
+        "estimated_usd": 0.0005906
+      }
+    ],
+    "seconds": 52.5
+  },
+  "limitations": [
+    "Visual observations are interpretations. Citations use one-based PDF pages.",
+    "Claim flags were manually reviewed against the PDF after model generation. See data/ground_truth/review.json."
+  ]
+}

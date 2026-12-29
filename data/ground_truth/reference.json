@@ -1,0 +1,70 @@
+{
+  "Airbnb": {
+    "problem": [
+      2,
+      "Price and lack of local connection"
+    ],
+    "solution": [
+      3,
+      "Rent space to travelers"
+    ],
+    "market_size": [
+      5,
+      "2 billion+ trips, 560M budget and online, 84M share assumption"
+    ],
+    "business_model": [
+      7,
+      "10% commission, $25 average fee, $2.1B projected by 2011"
+    ],
+    "team": [
+      11,
+      "Joe Gebbia, Brian Chesky, Nathan Blecharczyk and advisor Michael Seibel"
+    ],
+    "traction": [
+      13,
+      "User testimonials are qualitative"
+    ],
+    "ask": [
+      14,
+      "$500K angel round, 12 months, 80,000 transactions targeted"
+    ]
+  },
+  "UberCab": {
+    "problem": [
+      2,
+      "Inefficient taxi dispatch"
+    ],
+    "solution": [
+      4,
+      "On-demand service for professionals in American cities"
+    ],
+    "market_size": [
+      17,
+      "$4.2B annually; table credits Philip M. Parker"
+    ],
+    "business_model": [
+      7,
+      "Prepaid cashless billing"
+    ],
+    "team": [
+      25,
+      "Five advisors recruited; no leadership roster on progress slide"
+    ],
+    "traction": [
+      25,
+      "15 clients recruited; paying status unspecified"
+    ],
+    "ask": [
+      25,
+      "Raise a few million"
+    ],
+    "segment_check": [
+      18,
+      "2007 segments 64%, 15%, 12%, 9%"
+    ],
+    "forecast": [
+      20,
+      "5% of top five cities is a scenario"
+    ]
+  }
+}

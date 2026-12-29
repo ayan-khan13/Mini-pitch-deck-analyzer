@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "airbnbs-pitch-deck-1.pdf",
+    "sha256": "35e40e72ebd1a50176703ad7f2d66ce09267d2f2a84ab17dfa40f3f302a5fa9a",
+    "total_slides": 14,
+    "startup_name": "Airbnb",
+    "source_url": "https://upmetrics.co/templates/airbnbs-pitch-deck.pdf"
+  },
+  {
+    "filename": "uber-pitch-deck-2008.pdf",
+    "sha256": "dd45d5c79cab6a8ada45b0a99e2c4cc21c75447f1b96b7753ffa95a33141d803",
+    "total_slides": 25,
+    "startup_name": "UberCab",
+    "source_url": null,
+    "reference_url": "https://www.slideshare.net/slideshow/uber-pitch-deck/79089661",
+    "founder_url": "https://medium.com/@gc/the-beginning-of-uber-7fb17e544851"
+  }
+]
